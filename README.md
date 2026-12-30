@@ -11,6 +11,17 @@ I build machine learning systems end to end, from data and models to APIs, deplo
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**FraudShield**](https://github.com/VedaVachan/FraudShield) | End-to-end fraud detection on PaySim transactions with SHAP explanations, a canary gateway, reproducible pipelines and live monitoring | XGBoost · SHAP · FastAPI · DVC · MLflow · Prometheus · Grafana |
+| [**Spoken Digit Recognition**](https://github.com/VedaVachan/AI_Project) | Speaker-independent recognition of spoken digits from audio | Python · Audio ML |
+| [**Math Sprint**](https://github.com/VedaVachan/math-sprint) · [Live](https://math-sprint-tab1.onrender.com) | Real-time multiplayer mental-math race played from phones via QR code, with server-checked scoring and Team / Tournament modes | FastAPI · Socket.IO · JavaScript |
+| [**Public Health Insights Dashboard**](https://github.com/VedaVachan/DCV-project) · [Live](https://ramanagopalkodali.github.io/DCV_test/) | Team project: interactive dashboard and maps on the geographical spread of diseases across US states | Python · Jupyter · JavaScript · GeoJSON |
+| [**AirQuality-Intelligence**](https://github.com/VedaVachan/AirQuality-Intelligence) | Predicts AQI, finds pollution hotspots and suggests smart-city interventions | Python · ML |
+
+---
 ## 🛠️ Tech Stack
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
@@ -20,6 +31,7 @@ I build machine learning systems end to end, from data and models to APIs, deplo
 **MLOps / Backend:** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white) ![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat&logo=dvc&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
+
 
 ## 📊 GitHub Stats
 
